@@ -1,16 +1,18 @@
 # calculator_app
 
-A new Flutter project.
+2026年央视春节联欢晚会魔术同款计算器APP。
 
-## Getting Started
+## 使用方法
 
-This project is a starting point for a Flutter application.
+编译成安卓APP之后，安装在手机，打开计算器。
+随意执行一次计算，比如1111+2222=3333，
+然后息屏，息屏后请屏幕向下，防止观众看到屏幕。
+息屏后可以请随机观众点击屏幕，输入随机数字（当然并没有真正输入）。
 
-A few resources to get you started if this is your first Flutter project:
+之后开屏，开屏后屏幕上出现一些数字（魔术师可以向观众介绍这就是随机观众输入的数字），然后点击“=”，得到计算结果。
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+计算结果为当前月份日期小时分钟的组合。
+比如2月16日23:35，计算结果为2162335。
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+![Demo](demo.jpg)
+
